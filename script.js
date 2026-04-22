@@ -1,41 +1,53 @@
-console.log("Square of 8: "+Math.pow(8,2));
-console.log("Cube of 3: "+Math.pow(3,3));
-console.log("Square root of 81: "+Math.sqrt(81));
-console.log("Cube root of 27: "+Math.cbrt(27));
-console.log("Absolute value: "+Math.abs(-20));
-console.log("Round off value: "+Math.round(5.7));
-console.log(Math.floor(9.3));
-console.log(Math.ceil(4.2));
-console.log(Math.trunc(12.2343));
-console.log(Math.max(6,9));
-console.log(Math.min(4,2));
-console.log(Math.pow(2,4));
-console.log(Math.pow(3,3));
-console.log(Math.abs(Math.floor(Math.random()*5)-5));
-console.log(Math.trunc(Math.random()*10)+10);
-var a=10;
-console.log(a);
-var a=20;
-console.log(a);
-let b=20;
-console.log(b);
-b=70;
-console.log(b);
-const pi=22/7;
-console.log(pi);
-let str="Nishanth";
-console.log(str);
-let val=null;
-console.log(val);
-let def=undefined;
-console.log(def);
-console.log(typeof(10));
-console.log(typeof("String"));
-console.log(typeof(null));
-console.log(typeof([1,2,3]));
-console.log("Hello World");
-console.error("This is an error");
-console.warn("This is an warning");
-let num=[1,2,3];
-console.table(num);
-// console.clear();
+
+
+// 1.An object stores a username. Convert the username to uppercase and check whether its length is greater than 6.
+const obj = {
+    userName: "Nishanth"
+}
+obj.userName = obj.userName.toUpperCase();
+if (obj.userName.length > 6)
+    console.log("User name has greater than 6 characters");
+
+// 2.An object stores a number. Determine whether the number is less than 0.
+const num = {
+    Number: -10
+}
+if (num.Number < 0)
+    console.log("Number is negative");
+else
+    console.log("Maybe the number is positive or zero");
+
+// 3.An object stores two numbers. Find their difference and determine whether it is greater than 30.
+const twoNumbers = {
+    num1: 10,
+    num2: 30
+}
+if (obj.num1 >= 0 && obj.num2 >= 0 && Math.abs(twoNumbers.num1 - twoNumbers.num2) > 30)
+    console.log("Difference is greater than 30");
+else
+    console.log("Difference is not greater than 30");
+
+// 4.An object stores three numbers. Find the largest number and determine whether it is greater than 200.
+const threeNumbers = {
+    num1: 20, num2: 100, num3: 201
+}
+if (Math.max(Math.max(threeNumbers.num1, threeNumbers.num2), threeNumbers.num3) > 200)
+    console.log("Greatest number is greater than 200");
+else
+    console.log("Not an answer");
+
+
+// 5.An object stores a sentence. Determine whether the sentence contains more than three vowels.
+const sent = {
+    sentence: "The Lion king"
+}
+let cnt = 0;
+for (let i = 0; i < sent.sentence.length; i++) {
+    let c = sent.sentence.charAt(i);
+    if (c == 'a' || c == 'A' || c == 'e' || c == 'E' || c == 'i' || c == 'I' || c == 'o' || c == 'O' || c == 'u' || c == 'U')
+        cnt++;
+}
+if (cnt > 3)
+    console.log("Vowel is create than 3");
+else
+    console.log("Vowel is not greater than 3");
