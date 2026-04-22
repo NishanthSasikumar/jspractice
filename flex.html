@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Flexbox Demo</title>
+
+<style>
+
+    body
+    {
+        font-family:Arial;
+        margin:40px;
+    }
+
+    .flex-container
+    {
+        display:flex;
+        border:2px solid black;
+        margin-bottom:40px;
+        height:150px;
+    }
+
+    #flex1{
+        overflow: scroll;
+    }
+    .box
+    {
+        background:orange;
+        padding:20px;
+        margin:5px;
+        color:white;
+    }
+
+
+    .direction
+    {
+        flex-direction:column;  
+    }
+
+    .wrap
+    {
+        flex-wrap:wrap;
+        width:200px;
+    }
+
+    .justify
+    {
+        justify-content:space-between;
+    }
+
+
+    .align-items
+    {
+        align-items:center;
+    }
+
+
+    .align-content
+    {
+        flex-wrap:wrap;
+        align-content:space-between;
+        height:250px;
+        width:300px;
+    }
+
+    .gap{
+        gap:30px;
+    }
+
+    .grow .box1{
+        flex-grow:1;
+    }
+
+
+    .shrink{
+        width:200px;
+    }
+
+    .shrink .box{
+        width: 250px;
+        flex-shrink: 1;
+    }
+
+    .basis .box1{
+        flex-basis:100px;
+    }
+
+    .basis .box2{
+        flex-basis:200px;
+    }
+
+    .basis .box3{
+        flex-basis:50px;
+    }
+
+    .order .box1{
+        order:3;
+    }
+
+    .order .box2{
+        order:1;
+    }
+
+    .order .box3{
+        order:2;
+    }
+
+    .self{
+        align-items:center;
+    }
+
+    .self .box2{
+        align-self:flex-start;
+        background:red;
+    }
+
+</style>
+
+</head>
+
+<body>
+
+    <h2>Flex Direction</h2>
+        <div class="flex-container direction" id="flex1">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+
+    <h2>Flex Wrap</h2>
+    <div class="flex-container wrap">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+
+    <h2>Justify Content</h2>
+        <div class="flex-container justify">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+
+    <h2>Align Items</h2>
+        <div class="flex-container align-items">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+
+    <h2>Align Content</h2>
+        <div class="flex-container align-content">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+
+    <h2>Gap</h2>
+        <div class="flex-container gap">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+
+    <h2>Flex Grow</h2>
+        <div class="flex-container grow">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+    </div>
+
+
+    <h2>Flex Shrink</h2>
+        <div class="flex-container shrink">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+    </div>
+
+
+    <h2>Flex Basis</h2>
+        <div class="flex-container basis">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+    </div>
+
+
+    <h2>Order</h2>
+        <div class="flex-container order">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+    </div>
+
+
+    <h2>Align Self</h2>
+        <div class="flex-container self">
+        <div class="box">1</div>
+        <div class="box box2">2</div>
+        <div class="box">3</div>
+    </div>
+
+
+</body>
+</html>
