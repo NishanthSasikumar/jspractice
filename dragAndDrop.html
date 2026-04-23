@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #drag {
+        display: flex;
+    }
+    .input{
+        height: 20px;
+        width: 100px;
+        margin-left: 10px;
+    }
+    .dragItem {
+        height: 100px;
+        width: 100px;
+        background-color: red;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 10px;
+        cursor: grab;
+    }
+
+    .dropZone {
+        height: 450px;
+        width: 450px;
+        border: 2px solid black;
+        margin: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .dropDrag1 {
+        background-color: white;
+    }
+</style>
+
+<body>
+    <div id="drag">
+        <div class="dragItem input" draggable="true" id="drag1">Input</div>
+        <div class="dragItem input" draggable="true" id="drag2">Select</div>
+        <div class="dragItem input" draggable="true" id="drag3">radio</div>
+    </div>
+    <div class="dropZone" id="dropId"></div>
+    <script src="dragAndDrop.js"></script>
+</body>
+
+</html>
