@@ -1,0 +1,70 @@
+input
+{
+    padding: 9px;
+    border-radius: 3px;
+    margin: 10px;
+}
+input[type="text"]
+{
+    margin-left: 34px;
+}
+input[type="number"]
+{
+    margin-bottom: 20px;
+}
+#add{
+    margin-top: 10px;
+    margin-left: 90px;
+    padding: 8px;
+    width: 60px;
+    border-radius: 2px;
+}
+.total{
+    display: inline;
+}
+td,th,table{
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 10px;
+    border: 1px solid black;
+    padding: 10px;
+}
+table{
+    width: 60%;
+    border-collapse: collapse;
+}
+#first{
+    margin-right: 5px;
+}
+#clear{
+    padding: 8px;
+    margin-left: 5px;
+    border-radius: 2px;
+}
+#btn{
+    border: 0px;
+    border-radius: 2px;
+    margin-left: 2px;
+}
+.active{
+    display: none;
+}
+.error{
+    border: 2px solid red;
+}
+
+.small{
+    display: none;
+}
+.error2{
+    position: absolute;
+    top: 15.9%;
+    left: 5.5%;
+    color: red;
+}
+.error3{
+    position: absolute;
+    top: 23.9%;
+    left: 5.5%;
+    color: red;
+}
