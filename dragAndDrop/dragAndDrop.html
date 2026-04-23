@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dragAndDrop.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body class="bg-[#FAF7F2]">
+    <div id="mainBody" >
+        <div id="dragZone">
+            <div class="flex items-center justify-center w-[140px] h-[90px] bg-[#8B6343] text-white p-4 rounded mb-1 border-2 border-gray-400 InputItems" draggable="true" data-type="text">Input</div>
+            <div class="flex items-center justify-center w-[140px] h-[90px] bg-[#8B6343] text-white mb-1 border-2 border-gray-400 InputItems" draggable="true" data-type="file">File Input</div>
+            <div class="flex items-center justify-center w-[140px] h-[90px] bg-[#8B6343] text-white mb-1 border-2 border-gray-400 InputItems" draggable="true" data-type="textarea">TextArea</div>
+            <div class="flex items-center justify-center w-[140px] h-[90px] bg-[#8B6343] text-white mb-1 border-2 border-gray-400 InputItems" draggable="true" data-type="radio">Radio</div>
+            <div class="flex items-center justify-center w-[140px] h-[90px] bg-[#8B6343] text-white mb-1 border-2 border-gray-400 InputItems" draggable="true" data-type="checkbox">CheckBox</div>
+            <div class="flex items-center justify-center w-[140px] h-[90px] bg-[#8B6343] text-white mb-1 border-2 border-gray-400 InputItems" draggable="true" data-type="select">select</div>
+            <div class="flex items-center justify-center w-[140px] h-[90px] bg-[#8B6343] text-white mb-1 border-2 border-gray-400 InputItems" draggable="true" data-type="submit">submit</div>
+        </div>
+        <div id="dropZone" class="bg-[#F0EBE1]">
+            <h2 id="formBuilder" class="font-bold text-2xl">FormBuilder</h2>
+            <div class="flex gap-2">    
+                <button class="mt-[11px]" onclick="updateHome()" id="savebtn"><i class="fas fa-save" ></i></button>
+                
+                 <i class="fa-solid fa-eye mt-4" id="datum"></i>
+            </div>
+            <div id="dropZoneInputs"></div>
+        </div>
+        <!-- <div id="form">
+            <h2  id="live">Live Preview</h2>
+            <form id="formData">
+                <div id="formInputs"></div>
+                <input type="submit" id="submit">
+            </form>
+        </div> -->
+    </div>
+    <div id="model" class="displaying">
+        <div class="emer" id="good">
+            <form id="modelForm">
+                
+            </form>
+        </div>
+    </div>
+    <!-- <div id="modelStyle" class="displaying ">
+        <form id="styleForm" class="bg-[#FAF7F2]">
+        <div class="flexRow">
+            <label for="font">Font</label>
+            <select class="flexItem" id="font" name="font">
+                <option>Arial</option>
+                <option>Times New Roman</option>
+                <option>Helvetica Neue </option>
+                <option>Courier New</option>
+                <option>Verdana</option>
+                <option>Trebuchet MS</option>
+                <option>Georgia</option>
+                <option>Roboto</option>
+                <option>Open Sans</option>
+                <option>Montserrat</option>
+                <option>Lato</option>
+            </select>
+        </div>
+        <div class="flexRow">
+            <label for="colourPicker">Background-Colour</label>
+            <input class="flexItem" type="color" id="colourPicker" name="colourPicker" value="#ffffff">
+        </div>
+        <div class="flexRow">
+            <label for="inputColour">InputBoxColour</label>
+            <input class="flexItem" type="color" id="inputColour" name="inputColour" value="#ffffff"/>
+        </div>
+        <div class="flexRow">
+            <label for="colourPicker">fontcolour</label>
+            <input class="flexItem" type="color" id="colourPicker" name="fontcolour" value="#000000">
+        </div>
+        <div class="flexRow">
+            <label for="submitColor">SubmitColor</label>
+            <input class="flexItem" type="color" id="submitColor" name="submitColor" value="#ffffff">
+        </div>
+        <div>
+            <input  class="flexsubmit" type="submit" />
+        </div>
+        </form>
+    </div> -->
+    <div  id="formName" class="displaying bg-[#FAF7F2]">
+        <div id="name">
+            <h4 class="font-bold mb-2">FormName</h4>
+            <input id="formInput" class="rounded bg-[#FAF7F2] border-2 border-black w-full h-[40px] mb-2 "/>
+            <input id="formSubmit" class="bg-[#8B6343] text-white p-1 rounded ml-[35%]" type="submit" onclick="formSubmitfunc()">
+        </div>
+    </div>
+    <script src="dragAndDrop.js"></script>
+</body>
+
+</html>

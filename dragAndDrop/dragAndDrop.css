@@ -1,0 +1,214 @@
+* {
+    box-sizing: border-box;
+}
+
+h4 {
+    padding: 0px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+#mainBody {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 3%;
+}
+#formBuilder{
+    margin-bottom: 2px;
+}
+#dropZone {
+    height: auto;
+    border: 2px solid black;
+    width: 70%;
+    border-radius: 10px;
+    padding: 20px;
+}
+#dropZoneInputs #elementInput{
+    margin-top: 5px;
+    border-radius: 10px;
+}
+#elementInput{
+    border: 1px solid white;
+    /* padding: 10px; */
+}
+
+
+#elementInput>.items {
+    height: 45px;
+    width: 100%;
+
+}
+#elementInput > input[type="file"] {
+    height: 25px;
+    border: 0px;
+}
+
+
+.btn:hover{
+    background-color: lightgray;
+    border-radius: 4px;
+}
+
+textarea {
+    width: 100%;
+
+}
+
+/* .InputItems {
+    height: 90px;
+    width: 140px;
+    margin-bottom: 5px;
+    border: 2px dashed black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(227, 241, 246);
+    border-radius: 10px;
+}
+.InputItems:hover{
+    background-color: rgb(134, 204, 229);
+} */
+#dropZoneInputs {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+
+
+
+.displaying {
+    display: none;
+}
+
+
+
+.flexRow {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-left: 140px;
+}
+
+.flexemer {
+    margin-left: 27%;
+    margin-bottom: 5px;
+}
+
+.flexRow label {
+    width: 10px;
+
+}
+
+#model {
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    max-height: 100vh; 
+    overflow-y: auto;  
+    scrollbar-width: none;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.flexReq {
+    margin-left: 27%;
+    margin-bottom: 3%;
+}
+.impor{
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;  
+}
+
+#modelForm {
+    
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    width: 35%;
+    height: auto;
+
+}
+
+#modalSubmit {
+    margin-left: 40%;
+}
+
+#modelForm input {
+    margin-top: 5px;
+    
+    padding: 10px
+}
+
+.flex2 input {
+    margin-bottom: 3px;
+}
+
+.emer {
+    display: flex;
+    justify-content: center;
+}
+
+.modelStyle {
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#styleForm {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    justify-content: center;
+    gap: 10px;
+    margin-left: 30%;
+    margin-top: 14%;
+    width: 35%;
+    height: auto;
+}
+
+
+.flexItem{
+    margin-left: 100px;
+}
+.flexsubmit{
+    margin-left: 190px;
+}
+
+#formName{
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+#name{
+    margin-left: 37%;
+    margin-top:  20%;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: white;
+    width: 20%;
+}
+.top{
+    position: relative;
+    top: 30%;
+}
+/* #formInput{
+    border: 1px solid black;
+    width: 95%;
+    height: 25px;
+    margin-bottom: 5px;
+} */
