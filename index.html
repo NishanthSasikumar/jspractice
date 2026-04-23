@@ -4,32 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="index.css">
+    <style>
+        table{
+            width: 100%;
+        }
+        table,th,td{
+            border: 2px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+            text-align: center;
+            
+        }
+    </style>
 </head>
 <body>
-    <h2>
-        Expense Manager
-    </h2>
-    <label>
-        Title :
-        <input type="text" placeholder="Where you spend">
-        <small id="ref" class="small" >Should not empty</small>
-    </label>
-    <br>
-    <label>
-        Amount : 
-        <input  type="number" placeholder="Amount" min="1" step="1">
-    </label>
-    <br>
-    <h2 class="total">Total Expense: </h2>
-    <h2 class="total dynamic">0</h2>
-    <br><br>
-    <button onclick="validate()" id="add">Add</button>
-    <button id="clear" onclick="clearAll()">ClearAll</button>
-    <div id="div"></div>
-    </div>
+    <table id="table">
+        <th>id</th>
+        <th>Title</th>
+        <th>Body</th>
+        <th>Tags</th>
+        <th>Reactions</th>
+        <th>views</th>
+        <th>userId</th>
+    </table>
     <script src="index.js"></script>
 </body>
 </html>
-
-
